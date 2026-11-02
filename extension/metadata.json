@@ -1,0 +1,7 @@
+{
+  "uuid": "pcal@corentin",
+  "name": "Proton Calendar",
+  "description": "Next event from the Proton calendar share link (+ agent calendar) in the top-left of the panel; popup lists the week.",
+  "shell-version": ["46"],
+  "url": ""
+}

@@ -1,0 +1,13 @@
+[project]
+name = "pcal"
+version = "0.1.0"
+description = "Proton calendar share-link reader + agent-writable gist calendar"
+requires-python = ">=3.11"
+dependencies = ["icalendar>=6", "recurring-ical-events>=3"]
+
+[project.scripts]
+pcal = "pcal:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

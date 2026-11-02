@@ -1,0 +1,20 @@
+/* pcal — quiet dark popup matching dayplan; agent events in teal, ongoing in amber. */
+.pcal-panel { font-weight: 600; padding: 0 2px; }
+.pcal-panel-now { color: #f5c26b; }
+.pcal-menu .popup-menu-content { padding: 10px; }
+.pcal-root { spacing: 8px; }
+.pcal-header { spacing: 6px; padding: 0 2px; }
+.pcal-title { font-weight: 800; font-size: 12pt; }
+.pcal-sub { color: rgba(255,255,255,0.45); font-size: 9pt; }
+.pcal-day { font-weight: 700; color: rgba(255,255,255,0.6); padding-top: 6px; font-size: 9.5pt; }
+.pcal-day-today { color: #8ab4f8; }
+.pcal-row { spacing: 8px; padding: 2px 4px; border-radius: 6px; }
+.pcal-row:hover { background-color: rgba(255,255,255,0.08); }
+.pcal-time { color: rgba(255,255,255,0.55); font-feature-settings: "tnum"; min-width: 92px; font-size: 9.5pt; }
+.pcal-sum { font-size: 10pt; }
+.pcal-past { color: rgba(255,255,255,0.3); }
+.pcal-now { color: #f5c26b; font-weight: 700; }
+.pcal-agent { color: #6fd3c5; }
+.pcal-btn { border-radius: 99px; padding: 2px 8px; color: rgba(255,255,255,0.75); background-color: transparent; }
+.pcal-btn:hover { background-color: rgba(255,255,255,0.12); color: #fff; }
+.pcal-empty { color: rgba(255,255,255,0.4); padding: 4px; }
